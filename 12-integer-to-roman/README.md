@@ -1,3 +1,7 @@
+풀이  
+로마 숫자를 큰 값부터 정렬해서 배열에 저장한다.  
+num이 해당 값보다 크거나 같으면 로마 숫자를 결과에 추가하고, 그 값을 num에서 뺀다.  
+이를 반복하여 최종 로마 숫자를 만든다.  
 <h2><a href="https://leetcode.com/problems/integer-to-roman">Integer to Roman</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>Seven different symbols represent Roman numerals with the following values:</p>
 
 <table>
