@@ -1,3 +1,5 @@
+풀이  
+문자별 등장 횟수를 세고 내림차순으로 정렬한 뒤, 많이 등장한 문자부터 8개씩 묶어 1, 2, 3, 4번 누르도록 배치한다.  
 <h2><a href="https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i">Minimum Number of Pushes to Type Word I</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>You are given a string <code>word</code> containing <strong>distinct</strong> lowercase English letters.</p>
 
 <p>Telephone keypads have keys mapped with <strong>distinct</strong> collections of lowercase English letters, which can be used to form words by pushing them. For example, the key <code>2</code> is mapped with <code>[&quot;a&quot;,&quot;b&quot;,&quot;c&quot;]</code>, we need to push the key one time to type <code>&quot;a&quot;</code>, two times to type <code>&quot;b&quot;</code>, and three times to type <code>&quot;c&quot;</code> <em>.</em></p>
