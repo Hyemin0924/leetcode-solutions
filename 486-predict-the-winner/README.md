@@ -1,3 +1,5 @@
+풀이  
+양 끝 중 하나를 선택했을 때의 현재 플레이어1와 플레이어2의 최대 점수 차이를 DP로 저장하고, 두 선택 중 더 큰 값을 반복해서 구해 최종 점수 차이가 0 이상인지 확인한다.
 <h2><a href="https://leetcode.com/problems/predict-the-winner">Predict the Winner</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>You are given an integer array <code>nums</code>. Two players are playing a game with this array: player 1 and player 2.</p>
 
 <p>Player 1 and player 2 take turns, with player 1 starting first. Both players start the game with a score of <code>0</code>. At each turn, the player takes one of the numbers from either end of the array (i.e., <code>nums[0]</code> or <code>nums[nums.length - 1]</code>) which reduces the size of the array by <code>1</code>. The player adds the chosen number to their score. The game ends when there are no more elements in the array.</p>
